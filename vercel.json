@@ -1,0 +1,15 @@
+{
+  "framework": null,
+  "installCommand": "npm ci --no-audit --no-fund",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "headers": [
+    {"source": "/(.*)", "headers": [
+      {"key":"X-Robots-Tag","value":"noindex, nofollow, noarchive"},
+      {"key":"X-Content-Type-Options","value":"nosniff"},
+      {"key":"Referrer-Policy","value":"no-referrer"},
+      {"key":"X-Frame-Options","value":"DENY"}
+    ]},
+    {"source":"/assets/(.*)","headers":[{"key":"Cache-Control","value":"private, max-age=31536000, immutable"}]}
+  ]
+}

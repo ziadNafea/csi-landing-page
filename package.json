@@ -1,0 +1,1 @@
+{"name":"csi-static","version":"6.0.0","private":true,"scripts":{"build":"node build.cjs","export":"node build.cjs --local"},"dependencies":{"sharp":"0.35.6","wawoff2":"2.0.1"}}
